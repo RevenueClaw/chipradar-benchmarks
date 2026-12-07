@@ -1,0 +1,807 @@
+{
+  "generated": "2026-12-07 18:31 UTC",
+  "source": "https://chipradar.io",
+  "count": 100,
+  "products": [
+    {
+      "name": "Raspberry Pi 5 4GB",
+      "sku": "B0CK3L9WD3",
+      "best_price": 110.0,
+      "target_price": 110.0,
+      "stock": "in_stock",
+      "seller": "Newark"
+    },
+    {
+      "name": "Raspberry Pi 5 2GB",
+      "sku": "B0DDL91V2R",
+      "best_price": 85.25,
+      "target_price": 85.25,
+      "stock": "in_stock",
+      "seller": "Seeed Studio"
+    },
+    {
+      "name": "Raspberry Pi 5 1GB",
+      "sku": "B0CTT71Q86",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Raspberry Pi Zero 2 WH Kit",
+      "sku": "B0DRRDJKDV",
+      "best_price": 15.0,
+      "target_price": 15.0,
+      "stock": "in_stock",
+      "seller": "Adafruit"
+    },
+    {
+      "name": "Raspberry Pi 4 4GB",
+      "sku": "B09TTNF8BT",
+      "best_price": 105.6,
+      "target_price": 105.6,
+      "stock": "in_stock",
+      "seller": "Pimoroni"
+    },
+    {
+      "name": "Orange Pi 3 LTS 2GB",
+      "sku": "B0GY8BCQ21",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Radxa Rock 5 ITX 8GB",
+      "sku": "RADXA-R5ITX",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Radxa Rock 5 ITX+ 16GB",
+      "sku": "B0HLV9593R",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Radxa Rock 5T 16GB",
+      "sku": "B0DXQ3DTSK",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Radxa Zero 3W 4GB",
+      "sku": "B0CZD3QN3D",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Radxa Zero 3E 2GB",
+      "sku": "B0CZD1C54N",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Radxa Dragon Q8B 8GB",
+      "sku": "RADXA-DRAGONQ8B",
+      "best_price": 289.99,
+      "target_price": 289.99,
+      "stock": "in_stock",
+      "seller": "ALLNET China"
+    },
+    {
+      "name": "Radxa X2L 8GB",
+      "sku": "RADXA-X2L",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Raspberry Pi 5 8GB",
+      "sku": "B0CK2FCG1K",
+      "best_price": 175.0,
+      "target_price": 175.0,
+      "stock": "in_stock",
+      "seller": "PiShop.us"
+    },
+    {
+      "name": "Orange Pi 5 Plus 8GB",
+      "sku": "B0GYCWNYMT",
+      "best_price": 337.39,
+      "target_price": 337.39,
+      "stock": "in_stock",
+      "seller": "AliExpress"
+    },
+    {
+      "name": "Orange Pi 5 Pro 4GB",
+      "sku": "B0GQYZ8ZXG",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Orange Pi 5 16GB",
+      "sku": "B0BN15SS83",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "NVIDIA Jetson Orin Nano Super 8GB",
+      "sku": "B0BZJTQ5YP",
+      "best_price": 399.0,
+      "target_price": 399.0,
+      "stock": "in_stock",
+      "seller": "SparkFun"
+    },
+    {
+      "name": "NVIDIA Jetson Orin NX Super 8GB",
+      "sku": "B0C7ZYSWQV",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Raspberry Pi 4 8GB",
+      "sku": "B0899VXM8F",
+      "best_price": 165.0,
+      "target_price": 165.0,
+      "stock": "in_stock",
+      "seller": "PiShop.us"
+    },
+    {
+      "name": "Orange Pi 5 Pro 8GB",
+      "sku": "B0GS4ZPXJX",
+      "best_price": 410.89,
+      "target_price": 410.89,
+      "stock": "in_stock",
+      "seller": "AliExpress"
+    },
+    {
+      "name": "Orange Pi 5 Plus 16GB",
+      "sku": "B0GYCTT6YM",
+      "best_price": 439.59,
+      "target_price": 439.59,
+      "stock": "in_stock",
+      "seller": "AliExpress"
+    },
+    {
+      "name": "Raspberry Pi 5 16GB",
+      "sku": "B0DSPYPKRG",
+      "best_price": 385.0,
+      "target_price": 385.0,
+      "stock": "in_stock",
+      "seller": "PiShop.us"
+    },
+    {
+      "name": "Beelink SER7",
+      "sku": "B0CJB9FBMM",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Beelink GTi14 Ultra",
+      "sku": "B0H2CFH5WH",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "ACEMAGICIAN AM08 Pro",
+      "sku": "B0DGCNRRS3",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Minisforum UM790 Pro",
+      "sku": "B0C7V29HBQ",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Minisforum UM780 XTX",
+      "sku": "B0CH9LFSV3",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Minisforum MS-R1 64GB",
+      "sku": "B0G1M827TG",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Radxa Rock 5A 32GB",
+      "sku": "B0D1XHYKNP",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Radxa Rock 5C 32GB",
+      "sku": "B0DDKZT5B4",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Radxa Rock 5B+ 32GB",
+      "sku": "B0DDTNZM2Y",
+      "best_price": 1614.89,
+      "target_price": 1614.89,
+      "stock": "in_stock",
+      "seller": "AliExpress"
+    },
+    {
+      "name": "Orange Pi 5 Ultra 8GB",
+      "sku": "B0DP78CMV5",
+      "best_price": 548.49,
+      "target_price": 548.49,
+      "stock": "in_stock",
+      "seller": "AliExpress"
+    },
+    {
+      "name": "Orange Pi 5 Ultra 16GB",
+      "sku": "B0F3XLJ3RR",
+      "best_price": 821.79,
+      "target_price": 821.79,
+      "stock": "in_stock",
+      "seller": "AliExpress"
+    },
+    {
+      "name": "Banana Pi BPI-M6 4GB",
+      "sku": "B0CL9PM7J6",
+      "best_price": 194.87,
+      "target_price": 194.87,
+      "stock": "in_stock",
+      "seller": "AliExpress"
+    },
+    {
+      "name": "Banana Pi BPI-M7 16GB",
+      "sku": "B0CXF3D84W",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "GMKtec NucBox K4",
+      "sku": "B0CDRBPG7R",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Orion O6 64GB",
+      "sku": "B0F4JHQ1FK",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Orange Pi Zero 3 4GB",
+      "sku": "B0C9ZZKNL4",
+      "best_price": 82.79,
+      "target_price": 82.79,
+      "stock": "in_stock",
+      "seller": "AliExpress"
+    },
+    {
+      "name": "Orange Pi 3B 8GB",
+      "sku": "B0CDQ5KDK7",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Orange Pi 5 Pro 16GB",
+      "sku": "B0GYP2X5P6",
+      "best_price": 561.07,
+      "target_price": 561.07,
+      "stock": "in_stock",
+      "seller": "AliExpress"
+    },
+    {
+      "name": "Orange Pi 5 Max 16GB",
+      "sku": "B0GR464YZF",
+      "best_price": 316.07,
+      "target_price": 316.07,
+      "stock": "in_stock",
+      "seller": "AliExpress"
+    },
+    {
+      "name": "Orange Pi 5 Max 8GB",
+      "sku": "B0DB162HRV",
+      "best_price": 663.49,
+      "target_price": 663.49,
+      "stock": "in_stock",
+      "seller": "AliExpress"
+    },
+    {
+      "name": "Banana Pi BPI-M5",
+      "sku": "B0B2YZWSTM",
+      "best_price": 177.74,
+      "target_price": 177.74,
+      "stock": "in_stock",
+      "seller": "AliExpress"
+    },
+    {
+      "name": "Radxa ROCK 5A 8GB",
+      "sku": "B0C6DR7V8N",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Radxa ROCK 5C Lite 4GB",
+      "sku": "B0CYY27YZ8",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Radxa Rock 5B+ 8GB",
+      "sku": "B0DDTN8WNP",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Radxa Rock 5C 16GB",
+      "sku": "B0CYZYGJXH",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "GMKtec M6 Ultra 32GB",
+      "sku": "B0FLJQW1RD",
+      "best_price": 679.99,
+      "target_price": 679.99,
+      "stock": "in_stock",
+      "seller": "GMKtec Official"
+    },
+    {
+      "name": "GMKtec EVO-X2 64GB",
+      "sku": "B0FKYZF9HL",
+      "best_price": 2199.99,
+      "target_price": 2199.99,
+      "stock": "in_stock",
+      "seller": "GMKtec Official"
+    },
+    {
+      "name": "Beelink GTi15 Ultra 64GB",
+      "sku": "B0FM7SBXH7",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Beelink GTR9 Pro 128GB",
+      "sku": "B0FPQQYWQ1",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "GMKtec EVO-X2 128GB",
+      "sku": "GMKTEC-EVOX2-128",
+      "best_price": 3499.99,
+      "target_price": 3499.99,
+      "stock": "in_stock",
+      "seller": "GMKtec Official"
+    },
+    {
+      "name": "GMKtec EVO-X3 128GB",
+      "sku": "GMKTEC-EVOX3-128",
+      "best_price": 3799.99,
+      "target_price": 3799.99,
+      "stock": "in_stock",
+      "seller": "GMKtec Official"
+    },
+    {
+      "name": "Minisforum MS-S1 MAX 128GB",
+      "sku": "MINISF-MSS1MAX-128",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "GMKtec EVO-X5 Pro 192GB",
+      "sku": "GMKTEC-EVOX5-192",
+      "best_price": 6799.0,
+      "target_price": 6799.0,
+      "stock": "in_stock",
+      "seller": "GMKtec Official"
+    },
+    {
+      "name": "Minisforum MS-02 Ultra 192GB ECC",
+      "sku": "MINISF-MS02U-192",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Minisforum MS-S1 MAX-P495 192GB",
+      "sku": "MINISF-MSS1MAXP495-192",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Apple Mac mini M6 16GB",
+      "sku": "APPLE-MM-M6-16",
+      "best_price": 899.0,
+      "target_price": 899.0,
+      "stock": "in_stock",
+      "seller": "Apple Store"
+    },
+    {
+      "name": "Apple Mac mini M6 24GB",
+      "sku": "APPLE-MM-M6-24",
+      "best_price": 1299.0,
+      "target_price": 1299.0,
+      "stock": "in_stock",
+      "seller": "Apple Store"
+    },
+    {
+      "name": "Apple Mac mini M6 32GB",
+      "sku": "APPLE-MM-M6-32",
+      "best_price": 1799.0,
+      "target_price": 1799.0,
+      "stock": "in_stock",
+      "seller": "Apple Store"
+    },
+    {
+      "name": "Apple Mac mini M5 Pro 24GB",
+      "sku": "APPLE-MM-M5P-24",
+      "best_price": 1699.0,
+      "target_price": 1699.0,
+      "stock": "in_stock",
+      "seller": "Apple Store"
+    },
+    {
+      "name": "Apple Mac mini M5 Pro 64GB",
+      "sku": "APPLE-MM-M5P-64",
+      "best_price": 3199.0,
+      "target_price": 3199.0,
+      "stock": "in_stock",
+      "seller": "Apple Store"
+    },
+    {
+      "name": "Apple Mac Studio M5 Max 36GB",
+      "sku": "APPLE-MS-M5M-36",
+      "best_price": 2499.0,
+      "target_price": 2499.0,
+      "stock": "in_stock",
+      "seller": "Apple Store"
+    },
+    {
+      "name": "Apple Mac Studio M5 Max 64GB",
+      "sku": "APPLE-MS-M5M-64",
+      "best_price": 3799.0,
+      "target_price": 3799.0,
+      "stock": "in_stock",
+      "seller": "Apple Store"
+    },
+    {
+      "name": "Apple Mac Studio M5 Ultra 96GB",
+      "sku": "APPLE-MS-M5U-96",
+      "best_price": 5499.0,
+      "target_price": 5499.0,
+      "stock": "in_stock",
+      "seller": "Apple Store"
+    },
+    {
+      "name": "Apple Mac Studio M5 Max 48GB",
+      "sku": "APPLE-MS-M5M-48",
+      "best_price": 3099.0,
+      "target_price": 3099.0,
+      "stock": "in_stock",
+      "seller": "Apple Store"
+    },
+    {
+      "name": "Apple Mac Studio M5 Ultra 256GB",
+      "sku": "APPLE-MS-M5U-256",
+      "best_price": 9499.0,
+      "target_price": 9499.0,
+      "stock": "in_stock",
+      "seller": "Apple Store"
+    },
+    {
+      "name": "Geekom A9 Max 32GB",
+      "sku": "B0FJ213R6G",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Orange Pi 6 16GB",
+      "sku": "B0H6Q6NM6M",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Orange Pi 6 Plus 16GB",
+      "sku": "B0H1BY5BV5",
+      "best_price": 767.09,
+      "target_price": 767.09,
+      "stock": "in_stock",
+      "seller": "AliExpress"
+    },
+    {
+      "name": "Orange Pi 6 Plus 32GB",
+      "sku": "B0FX2MRWSJ",
+      "best_price": 1547.39,
+      "target_price": 1547.39,
+      "stock": "in_stock",
+      "seller": "AliExpress"
+    },
+    {
+      "name": "GEEKOM A5 2026 Edition",
+      "sku": "B0F2MCQ8XQ",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Radxa X4 N100 8GB",
+      "sku": "B0DM5ZHJK2",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Radxa Rock 4D 4GB",
+      "sku": "B0G32YL29F",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Radxa Zero 3W 2GB",
+      "sku": "B0CZD16K7Q",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Radxa CM5 4GB 32GB",
+      "sku": "B0D2Y38BMV",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Raspberry Pi CM5 Dev Kit 8GB",
+      "sku": "B0FN774SVT",
+      "best_price": 332.47,
+      "target_price": 332.47,
+      "stock": "in_stock",
+      "seller": "Newark"
+    },
+    {
+      "name": "Orange Pi 4 Pro 12GB",
+      "sku": "B0GS58H1XD",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Radxa Cubie A7S",
+      "sku": "B0GWM16Y45",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Orange Pi Zero 3W 6GB",
+      "sku": "B0GX6K85ZC",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "ZimaBoard 2 N150 16GB",
+      "sku": "B0FYPBZQ3Z",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "NVIDIA Jetson Thor DK",
+      "sku": "B0FTM2LXSF",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Raspberry Pi 4 4GB",
+      "sku": "B0B7RN5PPN",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Radxa Rock 5A 32GB",
+      "sku": "B0BN1Z55GS",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Orange Pi 5 Plus 8GB",
+      "sku": "B0C61P77GS",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Orange Pi 3B 8GB",
+      "sku": "B0CDP6R2XR",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Minisforum UM780 XTX",
+      "sku": "B0DFQ3YFXH",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Radxa Rock 5A 8GB",
+      "sku": "B0DXQ494W2",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Beelink SER7",
+      "sku": "B0F1D91CDR",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "NVIDIA Jetson Orin NX Super 8GB",
+      "sku": "B0GCMKH8YG",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Minisforum UM790 Pro",
+      "sku": "B0GFD4RGM5",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Orange Pi 3 LTS 2GB",
+      "sku": "B0GWJQ932V",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Orange Pi 6 Plus 32GB",
+      "sku": "B0H1BRFM76",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Minisforum MS-R1 64GB",
+      "sku": "B0H2VT4ZV1",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Orange Pi 5 Pro 16GB",
+      "sku": "B0H74MLJ4C",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Orange Pi 5 16GB",
+      "sku": "B0HC2P3S5Z",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Orange Pi 5 Max 16GB",
+      "sku": "B0HC2RRQY6",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "ACEMAGICIAN AM08 Pro",
+      "sku": "B0FQNGZD5D",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    },
+    {
+      "name": "Orion O6 64GB",
+      "sku": "B00DETBOTU",
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
+    }
+  ]
+}
