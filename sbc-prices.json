@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-07 19:02 UTC",
+  "generated": "2026-12-08 09:15 UTC",
   "source": "https://chipradar.io",
-  "count": 100,
+  "count": 101,
   "products": [
     {
       "name": "Raspberry Pi 5 4GB",
@@ -466,6 +466,14 @@
       "target_price": null,
       "stock": "unknown",
       "seller": null
+    },
+    {
+      "name": "Acer Veriton RA110 128GB",
+      "sku": "ACER-RA110-128",
+      "best_price": 5137.99,
+      "target_price": 5137.99,
+      "stock": "in_stock",
+      "seller": "CDW"
     },
     {
       "name": "Apple Mac mini M6 16GB",

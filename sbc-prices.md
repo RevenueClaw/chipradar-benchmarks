@@ -1,8 +1,8 @@
-# ChipRadar SBC Price Snapshot (2026-12-07 19:02 UTC)
+# ChipRadar SBC Price Snapshot (2026-12-08 09:15 UTC)
 
 Live single-board-computer best prices. Source: <https://chipradar.io>.
 
-_100 products._
+_101 products._
 
 | SBC | SKU | Best price (USD) | Stock | Seller |
 |---|---|---|---|---|
@@ -64,6 +64,7 @@ _100 products._
 | GMKtec EVO-X5 Pro 192GB | GMKTEC-EVOX5-192 | 6799.0 | in_stock | GMKtec Official |
 | Minisforum MS-02 Ultra 192GB ECC | MINISF-MS02U-192 | None | unknown | None |
 | Minisforum MS-S1 MAX-P495 192GB | MINISF-MSS1MAXP495-192 | None | unknown | None |
+| Acer Veriton RA110 128GB | ACER-RA110-128 | 5137.99 | in_stock | CDW |
 | Apple Mac mini M6 16GB | APPLE-MM-M6-16 | 899.0 | in_stock | Apple Store |
 | Apple Mac mini M6 24GB | APPLE-MM-M6-24 | 1299.0 | in_stock | Apple Store |
 | Apple Mac mini M6 32GB | APPLE-MM-M6-32 | 1799.0 | in_stock | Apple Store |
