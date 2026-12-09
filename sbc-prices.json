@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08 09:15 UTC",
+  "generated": "2026-12-09 09:15 UTC",
   "source": "https://chipradar.io",
   "count": 101,
   "products": [
@@ -118,8 +118,8 @@
     {
       "name": "Orange Pi 5 Plus 8GB",
       "sku": "B0GYCWNYMT",
-      "best_price": 337.39,
-      "target_price": 337.39,
+      "best_price": 337.19,
+      "target_price": 337.19,
       "stock": "in_stock",
       "seller": "AliExpress"
     },
@@ -166,16 +166,16 @@
     {
       "name": "Orange Pi 5 Pro 8GB",
       "sku": "B0GS4ZPXJX",
-      "best_price": 410.89,
-      "target_price": 410.89,
+      "best_price": 410.69,
+      "target_price": 410.69,
       "stock": "in_stock",
       "seller": "AliExpress"
     },
     {
       "name": "Orange Pi 5 Plus 16GB",
       "sku": "B0GYCTT6YM",
-      "best_price": 439.59,
-      "target_price": 439.59,
+      "best_price": 438.99,
+      "target_price": 438.99,
       "stock": "in_stock",
       "seller": "AliExpress"
     },
@@ -254,24 +254,24 @@
     {
       "name": "Radxa Rock 5B+ 32GB",
       "sku": "B0DDTNZM2Y",
-      "best_price": 1614.89,
-      "target_price": 1614.89,
+      "best_price": 1613.99,
+      "target_price": 1613.99,
       "stock": "in_stock",
       "seller": "AliExpress"
     },
     {
       "name": "Orange Pi 5 Ultra 8GB",
       "sku": "B0DP78CMV5",
-      "best_price": 548.49,
-      "target_price": 548.49,
+      "best_price": 548.19,
+      "target_price": 548.19,
       "stock": "in_stock",
       "seller": "AliExpress"
     },
     {
       "name": "Orange Pi 5 Ultra 16GB",
       "sku": "B0F3XLJ3RR",
-      "best_price": 821.79,
-      "target_price": 821.79,
+      "best_price": 821.29,
+      "target_price": 821.29,
       "stock": "in_stock",
       "seller": "AliExpress"
     },
@@ -310,8 +310,8 @@
     {
       "name": "Orange Pi Zero 3 4GB",
       "sku": "B0C9ZZKNL4",
-      "best_price": 82.79,
-      "target_price": 82.79,
+      "best_price": 101.59,
+      "target_price": 101.59,
       "stock": "in_stock",
       "seller": "AliExpress"
     },
@@ -342,8 +342,8 @@
     {
       "name": "Orange Pi 5 Max 8GB",
       "sku": "B0DB162HRV",
-      "best_price": 663.49,
-      "target_price": 663.49,
+      "best_price": 663.09,
+      "target_price": 663.09,
       "stock": "in_stock",
       "seller": "AliExpress"
     },
@@ -574,16 +574,16 @@
     {
       "name": "Orange Pi 6 Plus 16GB",
       "sku": "B0H1BY5BV5",
-      "best_price": 767.09,
-      "target_price": 767.09,
+      "best_price": 766.69,
+      "target_price": 766.69,
       "stock": "in_stock",
       "seller": "AliExpress"
     },
     {
       "name": "Orange Pi 6 Plus 32GB",
       "sku": "B0FX2MRWSJ",
-      "best_price": 1547.39,
-      "target_price": 1547.39,
+      "best_price": 1546.19,
+      "target_price": 1546.19,
       "stock": "in_stock",
       "seller": "AliExpress"
     },
