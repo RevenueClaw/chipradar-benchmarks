@@ -1,4 +1,4 @@
-# ChipRadar Hardware LLM Benchmarks (snapshot 2026-12-11 09:15 UTC)
+# ChipRadar Hardware LLM Benchmarks (snapshot 2026-12-12 09:15 UTC)
 
 Cited, community/vendor-published tokens/sec benchmarks for SBCs, Jetson
 modules and GPUs — with perf-per-dollar and perf-per-watt. Source of truth:

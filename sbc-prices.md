@@ -1,4 +1,4 @@
-# ChipRadar SBC Price Snapshot (2026-12-11 09:15 UTC)
+# ChipRadar SBC Price Snapshot (2026-12-12 09:15 UTC)
 
 Live single-board-computer best prices. Source: <https://chipradar.io>.
 
@@ -6,7 +6,7 @@ _101 products._
 
 | SBC | SKU | Best price (USD) | Stock | Seller |
 |---|---|---|---|---|
-| Raspberry Pi 5 4GB | B0CK3L9WD3 | 110.0 | in_stock | PiShop.us |
+| Raspberry Pi 5 4GB | B0CK3L9WD3 | 110.0 | in_stock | Newark |
 | Raspberry Pi 5 2GB | B0DDL91V2R | 85.25 | in_stock | Seeed Studio |
 | Raspberry Pi 5 1GB | B0CTT71Q86 | None | unknown | None |
 | Raspberry Pi Zero 2 WH Kit | B0DRRDJKDV | 15.0 | in_stock | Adafruit |
@@ -20,14 +20,14 @@ _101 products._
 | Radxa Dragon Q8B 8GB | RADXA-DRAGONQ8B | 289.99 | in_stock | ALLNET China |
 | Radxa X2L 8GB | RADXA-X2L | None | unknown | None |
 | Raspberry Pi 5 8GB | B0CK2FCG1K | 175.0 | in_stock | PiShop.us |
-| Orange Pi 5 Plus 8GB | B0GYCWNYMT | 354.49 | in_stock | AliExpress |
+| Orange Pi 5 Plus 8GB | B0GYCWNYMT | 354.09 | in_stock | AliExpress |
 | Orange Pi 5 Pro 4GB | B0GQYZ8ZXG | None | unknown | None |
 | Orange Pi 5 16GB | B0BN15SS83 | None | unknown | None |
 | NVIDIA Jetson Orin Nano Super 8GB | B0BZJTQ5YP | 399.0 | in_stock | SparkFun |
 | NVIDIA Jetson Orin NX Super 8GB | B0C7ZYSWQV | None | unknown | None |
 | Raspberry Pi 4 8GB | B0899VXM8F | 165.0 | in_stock | PiShop.us |
-| Orange Pi 5 Pro 8GB | B0GS4ZPXJX | 428.99 | in_stock | AliExpress |
-| Orange Pi 5 Plus 16GB | B0GYCTT6YM | 461.09 | in_stock | AliExpress |
+| Orange Pi 5 Pro 8GB | B0GS4ZPXJX | 428.09 | in_stock | AliExpress |
+| Orange Pi 5 Plus 16GB | B0GYCTT6YM | 460.29 | in_stock | AliExpress |
 | Raspberry Pi 5 16GB | B0DSPYPKRG | 385.0 | in_stock | PiShop.us |
 | Beelink SER7 | B0CJB9FBMM | None | unknown | None |
 | Beelink GTi14 Ultra | B0H2CFH5WH | None | unknown | None |
@@ -37,18 +37,18 @@ _101 products._
 | Minisforum MS-R1 64GB | B0G1M827TG | None | unknown | None |
 | Radxa Rock 5A 32GB | B0D1XHYKNP | None | unknown | None |
 | Radxa Rock 5C 32GB | B0DDKZT5B4 | None | unknown | None |
-| Radxa Rock 5B+ 32GB | B0DDTNZM2Y | 2095.49 | in_stock | AliExpress |
-| Orange Pi 5 Ultra 8GB | B0DP78CMV5 | 548.19 | in_stock | AliExpress |
-| Orange Pi 5 Ultra 16GB | B0F3XLJ3RR | 821.29 | in_stock | AliExpress |
+| Radxa Rock 5B+ 32GB | B0DDTNZM2Y | 2092.59 | in_stock | AliExpress |
+| Orange Pi 5 Ultra 8GB | B0DP78CMV5 | 547.39 | in_stock | AliExpress |
+| Orange Pi 5 Ultra 16GB | B0F3XLJ3RR | 820.19 | in_stock | AliExpress |
 | Banana Pi BPI-M6 4GB | B0CL9PM7J6 | 194.87 | in_stock | AliExpress |
 | Banana Pi BPI-M7 16GB | B0CXF3D84W | None | unknown | None |
 | GMKtec NucBox K4 | B0CDRBPG7R | None | unknown | None |
 | Orion O6 64GB | B0F4JHQ1FK | None | unknown | None |
-| Orange Pi Zero 3 4GB | B0C9ZZKNL4 | 100.49 | in_stock | AliExpress |
+| Orange Pi Zero 3 4GB | B0C9ZZKNL4 | 100.39 | in_stock | AliExpress |
 | Orange Pi 3B 8GB | B0CDQ5KDK7 | None | unknown | None |
 | Orange Pi 5 Pro 16GB | B0GYP2X5P6 | 561.07 | in_stock | AliExpress |
 | Orange Pi 5 Max 16GB | B0GR464YZF | 316.07 | in_stock | AliExpress |
-| Orange Pi 5 Max 8GB | B0DB162HRV | 663.09 | in_stock | AliExpress |
+| Orange Pi 5 Max 8GB | B0DB162HRV | 662.19 | in_stock | AliExpress |
 | Banana Pi BPI-M5 | B0B2YZWSTM | 177.74 | in_stock | AliExpress |
 | Radxa ROCK 5A 8GB | B0C6DR7V8N | None | unknown | None |
 | Radxa ROCK 5C Lite 4GB | B0CYY27YZ8 | None | unknown | None |
@@ -77,8 +77,8 @@ _101 products._
 | Apple Mac Studio M5 Ultra 256GB | APPLE-MS-M5U-256 | 9499.0 | in_stock | Apple Store |
 | Geekom A9 Max 32GB | B0FJ213R6G | None | unknown | None |
 | Orange Pi 6 16GB | B0H6Q6NM6M | None | unknown | None |
-| Orange Pi 6 Plus 16GB | B0H1BY5BV5 | 824.79 | in_stock | AliExpress |
-| Orange Pi 6 Plus 32GB | B0FX2MRWSJ | 1668.59 | in_stock | AliExpress |
+| Orange Pi 6 Plus 16GB | B0H1BY5BV5 | 823.59 | in_stock | AliExpress |
+| Orange Pi 6 Plus 32GB | B0FX2MRWSJ | 1666.09 | in_stock | AliExpress |
 | GEEKOM A5 2026 Edition | B0F2MCQ8XQ | None | unknown | None |
 | Radxa X4 N100 8GB | B0DM5ZHJK2 | None | unknown | None |
 | Radxa Rock 4D 4GB | B0G32YL29F | None | unknown | None |
