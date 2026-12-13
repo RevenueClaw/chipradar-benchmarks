@@ -1,4 +1,4 @@
-# ChipRadar SBC Price Snapshot (2026-12-12 09:15 UTC)
+# ChipRadar SBC Price Snapshot (2026-12-13 09:15 UTC)
 
 Live single-board-computer best prices. Source: <https://chipradar.io>.
 
@@ -28,7 +28,7 @@ _101 products._
 | Raspberry Pi 4 8GB | B0899VXM8F | 165.0 | in_stock | PiShop.us |
 | Orange Pi 5 Pro 8GB | B0GS4ZPXJX | 428.09 | in_stock | AliExpress |
 | Orange Pi 5 Plus 16GB | B0GYCTT6YM | 460.29 | in_stock | AliExpress |
-| Raspberry Pi 5 16GB | B0DSPYPKRG | 385.0 | in_stock | PiShop.us |
+| Raspberry Pi 5 16GB | B0DSPYPKRG | 385.0 | in_stock | Adafruit |
 | Beelink SER7 | B0CJB9FBMM | None | unknown | None |
 | Beelink GTi14 Ultra | B0H2CFH5WH | None | unknown | None |
 | ACEMAGICIAN AM08 Pro | B0DGCNRRS3 | None | unknown | None |

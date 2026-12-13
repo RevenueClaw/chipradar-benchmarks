@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12 09:15 UTC",
+  "generated": "2026-12-13 09:15 UTC",
   "source": "https://chipradar.io",
   "count": 101,
   "products": [
@@ -185,7 +185,7 @@
       "best_price": 385.0,
       "target_price": 385.0,
       "stock": "in_stock",
-      "seller": "PiShop.us"
+      "seller": "Adafruit"
     },
     {
       "name": "Beelink SER7",
