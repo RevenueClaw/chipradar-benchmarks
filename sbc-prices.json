@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20 09:15 UTC",
+  "generated": "2026-12-21 09:15 UTC",
   "source": "https://chipradar.io",
   "count": 101,
   "products": [
@@ -9,7 +9,7 @@
       "best_price": 110.0,
       "target_price": 110.0,
       "stock": "in_stock",
-      "seller": "SparkFun"
+      "seller": "PiShop.us"
     },
     {
       "name": "Raspberry Pi 5 2GB",
@@ -174,8 +174,8 @@
     {
       "name": "Orange Pi 5 Plus 16GB",
       "sku": "B0GYCTT6YM",
-      "best_price": 610.29,
-      "target_price": 610.29,
+      "best_price": 610.79,
+      "target_price": 610.79,
       "stock": "in_stock",
       "seller": "AliExpress"
     },
@@ -185,7 +185,7 @@
       "best_price": 385.0,
       "target_price": 385.0,
       "stock": "in_stock",
-      "seller": "Adafruit"
+      "seller": "PiShop.us"
     },
     {
       "name": "Beelink SER7",
@@ -574,16 +574,16 @@
     {
       "name": "Orange Pi 6 Plus 16GB",
       "sku": "B0H1BY5BV5",
-      "best_price": 819.59,
-      "target_price": 819.59,
+      "best_price": 853.69,
+      "target_price": 853.69,
       "stock": "in_stock",
       "seller": "AliExpress"
     },
     {
       "name": "Orange Pi 6 Plus 32GB",
       "sku": "B0FX2MRWSJ",
-      "best_price": 1658.59,
-      "target_price": 1658.59,
+      "best_price": 1727.69,
+      "target_price": 1727.69,
       "stock": "in_stock",
       "seller": "AliExpress"
     },

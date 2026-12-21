@@ -1,4 +1,4 @@
-# ChipRadar SBC Price Snapshot (2026-12-20 09:15 UTC)
+# ChipRadar SBC Price Snapshot (2026-12-21 09:15 UTC)
 
 Live single-board-computer best prices. Source: <https://chipradar.io>.
 
@@ -6,7 +6,7 @@ _101 products._
 
 | SBC | SKU | Best price (USD) | Stock | Seller |
 |---|---|---|---|---|
-| Raspberry Pi 5 4GB | B0CK3L9WD3 | 110.0 | in_stock | SparkFun |
+| Raspberry Pi 5 4GB | B0CK3L9WD3 | 110.0 | in_stock | PiShop.us |
 | Raspberry Pi 5 2GB | B0DDL91V2R | 85.25 | in_stock | Seeed Studio |
 | Raspberry Pi 5 1GB | B0CTT71Q86 | None | unknown | None |
 | Raspberry Pi Zero 2 WH Kit | B0DRRDJKDV | 15.0 | in_stock | Adafruit |
@@ -27,8 +27,8 @@ _101 products._
 | NVIDIA Jetson Orin NX Super 8GB | B0C7ZYSWQV | None | unknown | None |
 | Raspberry Pi 4 8GB | B0899VXM8F | 165.0 | in_stock | PiShop.us |
 | Orange Pi 5 Pro 8GB | B0GS4ZPXJX | 426.29 | in_stock | AliExpress |
-| Orange Pi 5 Plus 16GB | B0GYCTT6YM | 610.29 | in_stock | AliExpress |
-| Raspberry Pi 5 16GB | B0DSPYPKRG | 385.0 | in_stock | Adafruit |
+| Orange Pi 5 Plus 16GB | B0GYCTT6YM | 610.79 | in_stock | AliExpress |
+| Raspberry Pi 5 16GB | B0DSPYPKRG | 385.0 | in_stock | PiShop.us |
 | Beelink SER7 | B0CJB9FBMM | None | unknown | None |
 | Beelink GTi14 Ultra | B0H2CFH5WH | None | unknown | None |
 | ACEMAGICIAN AM08 Pro | B0DGCNRRS3 | None | unknown | None |
@@ -77,8 +77,8 @@ _101 products._
 | Apple Mac Studio M5 Ultra 256GB | APPLE-MS-M5U-256 | 9499.0 | in_stock | Apple Store |
 | Geekom A9 Max 32GB | B0FJ213R6G | None | unknown | None |
 | Orange Pi 6 16GB | B0H6Q6NM6M | None | unknown | None |
-| Orange Pi 6 Plus 16GB | B0H1BY5BV5 | 819.59 | in_stock | AliExpress |
-| Orange Pi 6 Plus 32GB | B0FX2MRWSJ | 1658.59 | in_stock | AliExpress |
+| Orange Pi 6 Plus 16GB | B0H1BY5BV5 | 853.69 | in_stock | AliExpress |
+| Orange Pi 6 Plus 32GB | B0FX2MRWSJ | 1727.69 | in_stock | AliExpress |
 | GEEKOM A5 2026 Edition | B0F2MCQ8XQ | None | unknown | None |
 | Radxa X4 N100 8GB | B0DM5ZHJK2 | None | unknown | None |
 | Radxa Rock 4D 4GB | B0G32YL29F | None | unknown | None |
