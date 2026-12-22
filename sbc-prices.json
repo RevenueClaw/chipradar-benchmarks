@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21 09:15 UTC",
+  "generated": "2026-12-22 09:15 UTC",
   "source": "https://chipradar.io",
   "count": 101,
   "products": [
@@ -622,10 +622,10 @@
     {
       "name": "Radxa CM5 4GB 32GB",
       "sku": "B0D2Y38BMV",
-      "best_price": null,
-      "target_price": null,
-      "stock": "unknown",
-      "seller": null
+      "best_price": 189.99,
+      "target_price": 189.99,
+      "stock": "in_stock",
+      "seller": "ALLNET China"
     },
     {
       "name": "Raspberry Pi CM5 Dev Kit 8GB",

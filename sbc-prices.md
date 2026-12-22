@@ -1,4 +1,4 @@
-# ChipRadar SBC Price Snapshot (2026-12-21 09:15 UTC)
+# ChipRadar SBC Price Snapshot (2026-12-22 09:15 UTC)
 
 Live single-board-computer best prices. Source: <https://chipradar.io>.
 
@@ -83,7 +83,7 @@ _101 products._
 | Radxa X4 N100 8GB | B0DM5ZHJK2 | None | unknown | None |
 | Radxa Rock 4D 4GB | B0G32YL29F | None | unknown | None |
 | Radxa Zero 3W 2GB | B0CZD16K7Q | None | unknown | None |
-| Radxa CM5 4GB 32GB | B0D2Y38BMV | None | unknown | None |
+| Radxa CM5 4GB 32GB | B0D2Y38BMV | 189.99 | in_stock | ALLNET China |
 | Raspberry Pi CM5 Dev Kit 8GB | B0FN774SVT | 332.47 | in_stock | Newark |
 | Orange Pi 4 Pro 12GB | B0GS58H1XD | None | unknown | None |
 | Radxa Cubie A7S | B0GWM16Y45 | None | unknown | None |
