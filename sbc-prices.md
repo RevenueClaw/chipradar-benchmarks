@@ -1,4 +1,4 @@
-# ChipRadar SBC Price Snapshot (2026-12-22 09:15 UTC)
+# ChipRadar SBC Price Snapshot (2026-12-23 09:15 UTC)
 
 Live single-board-computer best prices. Source: <https://chipradar.io>.
 
@@ -52,7 +52,7 @@ _101 products._
 | Banana Pi BPI-M5 | B0B2YZWSTM | 177.74 | in_stock | AliExpress |
 | Radxa ROCK 5A 8GB | B0C6DR7V8N | None | unknown | None |
 | Radxa ROCK 5C Lite 4GB | B0CYY27YZ8 | None | unknown | None |
-| Radxa Rock 5B+ 8GB | B0DDTN8WNP | 289.99 | in_stock | ALLNET China |
+| Radxa Rock 5B+ 8GB | B0DDTN8WNP | None | unknown | None |
 | Radxa Rock 5C 16GB | B0CYZYGJXH | None | unknown | None |
 | GMKtec M6 Ultra 32GB | B0FLJQW1RD | None | unknown | None |
 | GMKtec EVO-X2 64GB | B0FKYZF9HL | 2199.99 | in_stock | GMKtec Official |
