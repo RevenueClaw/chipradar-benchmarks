@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23 09:15 UTC",
+  "generated": "2026-12-24 09:15 UTC",
   "source": "https://chipradar.io",
   "count": 101,
   "products": [
@@ -14,10 +14,10 @@
     {
       "name": "Raspberry Pi 5 2GB",
       "sku": "B0DDL91V2R",
-      "best_price": 85.25,
-      "target_price": 85.25,
+      "best_price": 81.84,
+      "target_price": 81.84,
       "stock": "in_stock",
-      "seller": "Seeed Studio"
+      "seller": "Pimoroni"
     },
     {
       "name": "Raspberry Pi 5 1GB",
@@ -390,10 +390,10 @@
     {
       "name": "GMKtec M6 Ultra 32GB",
       "sku": "B0FLJQW1RD",
-      "best_price": null,
-      "target_price": null,
-      "stock": "unknown",
-      "seller": null
+      "best_price": 679.99,
+      "target_price": 679.99,
+      "stock": "in_stock",
+      "seller": "GMKtec Official"
     },
     {
       "name": "GMKtec EVO-X2 64GB",

@@ -1,4 +1,4 @@
-# ChipRadar SBC Price Snapshot (2026-12-23 09:15 UTC)
+# ChipRadar SBC Price Snapshot (2026-12-24 09:15 UTC)
 
 Live single-board-computer best prices. Source: <https://chipradar.io>.
 
@@ -7,7 +7,7 @@ _101 products._
 | SBC | SKU | Best price (USD) | Stock | Seller |
 |---|---|---|---|---|
 | Raspberry Pi 5 4GB | B0CK3L9WD3 | 110.0 | in_stock | PiShop.us |
-| Raspberry Pi 5 2GB | B0DDL91V2R | 85.25 | in_stock | Seeed Studio |
+| Raspberry Pi 5 2GB | B0DDL91V2R | 81.84 | in_stock | Pimoroni |
 | Raspberry Pi 5 1GB | B0CTT71Q86 | None | unknown | None |
 | Raspberry Pi Zero 2 WH Kit | B0DRRDJKDV | 15.0 | in_stock | Adafruit |
 | Raspberry Pi 4 4GB | B09TTNF8BT | 105.6 | in_stock | Pimoroni |
@@ -54,7 +54,7 @@ _101 products._
 | Radxa ROCK 5C Lite 4GB | B0CYY27YZ8 | None | unknown | None |
 | Radxa Rock 5B+ 8GB | B0DDTN8WNP | None | unknown | None |
 | Radxa Rock 5C 16GB | B0CYZYGJXH | None | unknown | None |
-| GMKtec M6 Ultra 32GB | B0FLJQW1RD | None | unknown | None |
+| GMKtec M6 Ultra 32GB | B0FLJQW1RD | 679.99 | in_stock | GMKtec Official |
 | GMKtec EVO-X2 64GB | B0FKYZF9HL | 2199.99 | in_stock | GMKtec Official |
 | Beelink GTi15 Ultra 64GB | B0FM7SBXH7 | None | unknown | None |
 | Beelink GTR9 Pro 128GB | B0FPQQYWQ1 | None | unknown | None |
