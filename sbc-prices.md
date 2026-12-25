@@ -1,4 +1,4 @@
-# ChipRadar SBC Price Snapshot (2026-12-24 09:15 UTC)
+# ChipRadar SBC Price Snapshot (2026-12-25 09:15 UTC)
 
 Live single-board-computer best prices. Source: <https://chipradar.io>.
 
@@ -20,14 +20,14 @@ _101 products._
 | Radxa Dragon Q8B 8GB | RADXA-DRAGONQ8B | 289.99 | in_stock | ALLNET China |
 | Radxa X2L 8GB | RADXA-X2L | None | unknown | None |
 | Raspberry Pi 5 8GB | B0CK2FCG1K | 175.0 | in_stock | PiShop.us |
-| Orange Pi 5 Plus 8GB | B0GYCWNYMT | 469.69 | in_stock | AliExpress |
+| Orange Pi 5 Plus 8GB | B0GYCWNYMT | 357.99 | in_stock | AliExpress |
 | Orange Pi 5 Pro 4GB | B0GQYZ8ZXG | None | unknown | None |
 | Orange Pi 5 16GB | B0BN15SS83 | None | unknown | None |
 | NVIDIA Jetson Orin Nano Super 8GB | B0BZJTQ5YP | 399.0 | in_stock | SparkFun |
 | NVIDIA Jetson Orin NX Super 8GB | B0C7ZYSWQV | None | unknown | None |
 | Raspberry Pi 4 8GB | B0899VXM8F | 165.0 | in_stock | PiShop.us |
 | Orange Pi 5 Pro 8GB | B0GS4ZPXJX | 426.29 | in_stock | AliExpress |
-| Orange Pi 5 Plus 16GB | B0GYCTT6YM | 610.79 | in_stock | AliExpress |
+| Orange Pi 5 Plus 16GB | B0GYCTT6YM | 465.39 | in_stock | AliExpress |
 | Raspberry Pi 5 16GB | B0DSPYPKRG | 385.0 | in_stock | PiShop.us |
 | Beelink SER7 | B0CJB9FBMM | None | unknown | None |
 | Beelink GTi14 Ultra | B0H2CFH5WH | None | unknown | None |
@@ -65,20 +65,20 @@ _101 products._
 | Minisforum MS-02 Ultra 192GB ECC | MINISF-MS02U-192 | None | unknown | None |
 | Minisforum MS-S1 MAX-P495 192GB | MINISF-MSS1MAXP495-192 | None | unknown | None |
 | Acer Veriton RA110 128GB | ACER-RA110-128 | 5137.99 | in_stock | CDW |
-| Apple Mac mini M6 16GB | APPLE-MM-M6-16 | 899.0 | in_stock | Apple Store |
-| Apple Mac mini M6 24GB | APPLE-MM-M6-24 | 1299.0 | in_stock | Apple Store |
-| Apple Mac mini M6 32GB | APPLE-MM-M6-32 | 1799.0 | in_stock | Apple Store |
-| Apple Mac mini M5 Pro 24GB | APPLE-MM-M5P-24 | 1699.0 | in_stock | Apple Store |
-| Apple Mac mini M5 Pro 64GB | APPLE-MM-M5P-64 | 3199.0 | in_stock | Apple Store |
-| Apple Mac Studio M5 Max 36GB | APPLE-MS-M5M-36 | 2499.0 | in_stock | Apple Store |
-| Apple Mac Studio M5 Max 64GB | APPLE-MS-M5M-64 | 3799.0 | in_stock | Apple Store |
-| Apple Mac Studio M5 Ultra 96GB | APPLE-MS-M5U-96 | 5499.0 | in_stock | Apple Store |
-| Apple Mac Studio M5 Max 48GB | APPLE-MS-M5M-48 | 3099.0 | in_stock | Apple Store |
-| Apple Mac Studio M5 Ultra 256GB | APPLE-MS-M5U-256 | 9499.0 | in_stock | Apple Store |
+| Apple Mac mini M6 16GB | APPLE-MM-M6-16 | None | unknown | None |
+| Apple Mac mini M6 24GB | APPLE-MM-M6-24 | None | unknown | None |
+| Apple Mac mini M6 32GB | APPLE-MM-M6-32 | None | unknown | None |
+| Apple Mac mini M5 Pro 24GB | APPLE-MM-M5P-24 | None | unknown | None |
+| Apple Mac mini M5 Pro 64GB | APPLE-MM-M5P-64 | None | unknown | None |
+| Apple Mac Studio M5 Max 36GB | APPLE-MS-M5M-36 | None | unknown | None |
+| Apple Mac Studio M5 Max 64GB | APPLE-MS-M5M-64 | None | unknown | None |
+| Apple Mac Studio M5 Ultra 96GB | APPLE-MS-M5U-96 | None | unknown | None |
+| Apple Mac Studio M5 Max 48GB | APPLE-MS-M5M-48 | None | unknown | None |
+| Apple Mac Studio M5 Ultra 256GB | APPLE-MS-M5U-256 | None | unknown | None |
 | Geekom A9 Max 32GB | B0FJ213R6G | None | unknown | None |
 | Orange Pi 6 16GB | B0H6Q6NM6M | None | unknown | None |
-| Orange Pi 6 Plus 16GB | B0H1BY5BV5 | 853.69 | in_stock | AliExpress |
-| Orange Pi 6 Plus 32GB | B0FX2MRWSJ | 1727.69 | in_stock | AliExpress |
+| Orange Pi 6 Plus 16GB | B0H1BY5BV5 | 856.29 | in_stock | AliExpress |
+| Orange Pi 6 Plus 32GB | B0FX2MRWSJ | 1732.19 | in_stock | AliExpress |
 | GEEKOM A5 2026 Edition | B0F2MCQ8XQ | None | unknown | None |
 | Radxa X4 N100 8GB | B0DM5ZHJK2 | None | unknown | None |
 | Radxa Rock 4D 4GB | B0G32YL29F | None | unknown | None |
