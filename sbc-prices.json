@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25 09:15 UTC",
+  "generated": "2026-12-26 09:15 UTC",
   "source": "https://chipradar.io",
   "count": 101,
   "products": [
@@ -118,8 +118,8 @@
     {
       "name": "Orange Pi 5 Plus 8GB",
       "sku": "B0GYCWNYMT",
-      "best_price": 357.99,
-      "target_price": 357.99,
+      "best_price": 358.29,
+      "target_price": 358.29,
       "stock": "in_stock",
       "seller": "AliExpress"
     },
@@ -174,8 +174,8 @@
     {
       "name": "Orange Pi 5 Plus 16GB",
       "sku": "B0GYCTT6YM",
-      "best_price": 465.39,
-      "target_price": 465.39,
+      "best_price": 466.19,
+      "target_price": 466.19,
       "stock": "in_stock",
       "seller": "AliExpress"
     },
@@ -390,10 +390,10 @@
     {
       "name": "GMKtec M6 Ultra 32GB",
       "sku": "B0FLJQW1RD",
-      "best_price": 679.99,
-      "target_price": 679.99,
-      "stock": "in_stock",
-      "seller": "GMKtec Official"
+      "best_price": null,
+      "target_price": null,
+      "stock": "unknown",
+      "seller": null
     },
     {
       "name": "GMKtec EVO-X2 64GB",
@@ -478,82 +478,82 @@
     {
       "name": "Apple Mac mini M6 16GB",
       "sku": "APPLE-MM-M6-16",
-      "best_price": null,
-      "target_price": null,
-      "stock": "unknown",
-      "seller": null
+      "best_price": 899.0,
+      "target_price": 899.0,
+      "stock": "in_stock",
+      "seller": "Apple Store"
     },
     {
       "name": "Apple Mac mini M6 24GB",
       "sku": "APPLE-MM-M6-24",
-      "best_price": null,
-      "target_price": null,
-      "stock": "unknown",
-      "seller": null
+      "best_price": 1299.0,
+      "target_price": 1299.0,
+      "stock": "in_stock",
+      "seller": "Apple Store"
     },
     {
       "name": "Apple Mac mini M6 32GB",
       "sku": "APPLE-MM-M6-32",
-      "best_price": null,
-      "target_price": null,
-      "stock": "unknown",
-      "seller": null
+      "best_price": 1799.0,
+      "target_price": 1799.0,
+      "stock": "in_stock",
+      "seller": "Apple Store"
     },
     {
       "name": "Apple Mac mini M5 Pro 24GB",
       "sku": "APPLE-MM-M5P-24",
-      "best_price": null,
-      "target_price": null,
-      "stock": "unknown",
-      "seller": null
+      "best_price": 1699.0,
+      "target_price": 1699.0,
+      "stock": "in_stock",
+      "seller": "Apple Store"
     },
     {
       "name": "Apple Mac mini M5 Pro 64GB",
       "sku": "APPLE-MM-M5P-64",
-      "best_price": null,
-      "target_price": null,
-      "stock": "unknown",
-      "seller": null
+      "best_price": 3199.0,
+      "target_price": 3199.0,
+      "stock": "in_stock",
+      "seller": "Apple Store"
     },
     {
       "name": "Apple Mac Studio M5 Max 36GB",
       "sku": "APPLE-MS-M5M-36",
-      "best_price": null,
-      "target_price": null,
-      "stock": "unknown",
-      "seller": null
+      "best_price": 2499.0,
+      "target_price": 2499.0,
+      "stock": "in_stock",
+      "seller": "Apple Store"
     },
     {
       "name": "Apple Mac Studio M5 Max 64GB",
       "sku": "APPLE-MS-M5M-64",
-      "best_price": null,
-      "target_price": null,
-      "stock": "unknown",
-      "seller": null
+      "best_price": 3799.0,
+      "target_price": 3799.0,
+      "stock": "in_stock",
+      "seller": "Apple Store"
     },
     {
       "name": "Apple Mac Studio M5 Ultra 96GB",
       "sku": "APPLE-MS-M5U-96",
-      "best_price": null,
-      "target_price": null,
-      "stock": "unknown",
-      "seller": null
+      "best_price": 5499.0,
+      "target_price": 5499.0,
+      "stock": "in_stock",
+      "seller": "Apple Store"
     },
     {
       "name": "Apple Mac Studio M5 Max 48GB",
       "sku": "APPLE-MS-M5M-48",
-      "best_price": null,
-      "target_price": null,
-      "stock": "unknown",
-      "seller": null
+      "best_price": 3099.0,
+      "target_price": 3099.0,
+      "stock": "in_stock",
+      "seller": "Apple Store"
     },
     {
       "name": "Apple Mac Studio M5 Ultra 256GB",
       "sku": "APPLE-MS-M5U-256",
-      "best_price": null,
-      "target_price": null,
-      "stock": "unknown",
-      "seller": null
+      "best_price": 9499.0,
+      "target_price": 9499.0,
+      "stock": "in_stock",
+      "seller": "Apple Store"
     },
     {
       "name": "Geekom A9 Max 32GB",
@@ -574,16 +574,16 @@
     {
       "name": "Orange Pi 6 Plus 16GB",
       "sku": "B0H1BY5BV5",
-      "best_price": 856.29,
-      "target_price": 856.29,
+      "best_price": 857.49,
+      "target_price": 857.49,
       "stock": "in_stock",
       "seller": "AliExpress"
     },
     {
       "name": "Orange Pi 6 Plus 32GB",
       "sku": "B0FX2MRWSJ",
-      "best_price": 1732.19,
-      "target_price": 1732.19,
+      "best_price": 1734.29,
+      "target_price": 1734.29,
       "stock": "in_stock",
       "seller": "AliExpress"
     },
