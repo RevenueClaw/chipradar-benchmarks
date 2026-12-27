@@ -1,4 +1,4 @@
-# ChipRadar SBC Price Snapshot (2026-12-26 09:15 UTC)
+# ChipRadar SBC Price Snapshot (2026-12-27 09:15 UTC)
 
 Live single-board-computer best prices. Source: <https://chipradar.io>.
 
