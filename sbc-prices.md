@@ -1,4 +1,4 @@
-# ChipRadar SBC Price Snapshot (2026-12-30 09:15 UTC)
+# ChipRadar SBC Price Snapshot (2026-12-31 09:15 UTC)
 
 Live single-board-computer best prices. Source: <https://chipradar.io>.
 
@@ -20,14 +20,14 @@ _101 products._
 | Radxa Dragon Q8B 8GB | RADXA-DRAGONQ8B | 289.99 | in_stock | ALLNET China |
 | Radxa X2L 8GB | RADXA-X2L | None | unknown | None |
 | Raspberry Pi 5 8GB | B0CK2FCG1K | 175.0 | in_stock | PiShop.us |
-| Orange Pi 5 Plus 8GB | B0GYCWNYMT | 472.39 | in_stock | AliExpress |
+| Orange Pi 5 Plus 8GB | B0GYCWNYMT | 472.79 | in_stock | AliExpress |
 | Orange Pi 5 Pro 4GB | B0GQYZ8ZXG | None | unknown | None |
 | Orange Pi 5 16GB | B0BN15SS83 | None | unknown | None |
 | NVIDIA Jetson Orin Nano Super 8GB | B0BZJTQ5YP | 399.0 | in_stock | SparkFun |
 | NVIDIA Jetson Orin NX Super 8GB | B0C7ZYSWQV | None | unknown | None |
 | Raspberry Pi 4 8GB | B0899VXM8F | 165.0 | in_stock | PiShop.us |
 | Orange Pi 5 Pro 8GB | B0GS4ZPXJX | 426.29 | in_stock | AliExpress |
-| Orange Pi 5 Plus 16GB | B0GYCTT6YM | 614.49 | in_stock | AliExpress |
+| Orange Pi 5 Plus 16GB | B0GYCTT6YM | 615.09 | in_stock | AliExpress |
 | Raspberry Pi 5 16GB | B0DSPYPKRG | 385.0 | in_stock | PiShop.us |
 | Beelink SER7 | B0CJB9FBMM | None | unknown | None |
 | Beelink GTi14 Ultra | B0H2CFH5WH | None | unknown | None |
@@ -77,8 +77,8 @@ _101 products._
 | Apple Mac Studio M5 Ultra 256GB | APPLE-MS-M5U-256 | 9499.0 | in_stock | Apple Store |
 | Geekom A9 Max 32GB | B0FJ213R6G | None | unknown | None |
 | Orange Pi 6 16GB | B0H6Q6NM6M | None | unknown | None |
-| Orange Pi 6 Plus 16GB | B0H1BY5BV5 | 858.29 | in_stock | AliExpress |
-| Orange Pi 6 Plus 32GB | B0FX2MRWSJ | 1736.79 | in_stock | AliExpress |
+| Orange Pi 6 Plus 16GB | B0H1BY5BV5 | 859.49 | in_stock | AliExpress |
+| Orange Pi 6 Plus 32GB | B0FX2MRWSJ | 1738.89 | in_stock | AliExpress |
 | GEEKOM A5 2026 Edition | B0F2MCQ8XQ | None | unknown | None |
 | Radxa X4 N100 8GB | B0DM5ZHJK2 | None | unknown | None |
 | Radxa Rock 4D 4GB | B0G32YL29F | None | unknown | None |

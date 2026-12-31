@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 09:15 UTC",
+  "generated": "2026-12-31 09:15 UTC",
   "source": "https://chipradar.io",
   "count": 101,
   "products": [
@@ -118,8 +118,8 @@
     {
       "name": "Orange Pi 5 Plus 8GB",
       "sku": "B0GYCWNYMT",
-      "best_price": 472.39,
-      "target_price": 472.39,
+      "best_price": 472.79,
+      "target_price": 472.79,
       "stock": "in_stock",
       "seller": "AliExpress"
     },
@@ -174,8 +174,8 @@
     {
       "name": "Orange Pi 5 Plus 16GB",
       "sku": "B0GYCTT6YM",
-      "best_price": 614.49,
-      "target_price": 614.49,
+      "best_price": 615.09,
+      "target_price": 615.09,
       "stock": "in_stock",
       "seller": "AliExpress"
     },
@@ -574,16 +574,16 @@
     {
       "name": "Orange Pi 6 Plus 16GB",
       "sku": "B0H1BY5BV5",
-      "best_price": 858.29,
-      "target_price": 858.29,
+      "best_price": 859.49,
+      "target_price": 859.49,
       "stock": "in_stock",
       "seller": "AliExpress"
     },
     {
       "name": "Orange Pi 6 Plus 32GB",
       "sku": "B0FX2MRWSJ",
-      "best_price": 1736.79,
-      "target_price": 1736.79,
+      "best_price": 1738.89,
+      "target_price": 1738.89,
       "stock": "in_stock",
       "seller": "AliExpress"
     },
