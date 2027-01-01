@@ -3,10 +3,10 @@
 Machine-readable snapshots of ChipRadar's live hardware/LLM benchmark and SBC price
 tables, republished nightly for developers, researchers and agent crawlers.
 
-- `benchmarks.json` / `benchmarks.md` — hardware LLM tokens/sec benchmarks (153 rows)
+- `benchmarks.json` / `benchmarks.md` — hardware LLM tokens/sec benchmarks (175 rows)
 - `sbc-prices.json` / `sbc-prices.md` — SBC best-price snapshot (101 products)
 
-**Snapshot:** 2026-12-31 09:15 UTC
+**Snapshot:** 2027-01-01 09:15 UTC
 **Source of truth:** <https://chipradar.io/benchmarks/llm> · <https://chipradar.io>
 
 All figures are cited from community/vendor-published sources; no figures are

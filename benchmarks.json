@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-31 09:15 UTC",
+  "generated": "2027-01-01 09:15 UTC",
   "source": "https://chipradar.io/benchmarks/llm",
-  "count": 153,
+  "count": 175,
   "rows": [
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -12,7 +12,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.6634",
       "tokens_per_watt": "29.622",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -23,7 +23,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.6406",
       "tokens_per_watt": "24.721",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -34,7 +34,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.5309",
       "tokens_per_watt": "18.651",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -45,7 +45,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.4843",
       "tokens_per_watt": "21.259",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -56,7 +56,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.4634",
       "tokens_per_watt": "17.160",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -67,7 +67,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.4606",
       "tokens_per_watt": "27.579",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -78,7 +78,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.4534",
       "tokens_per_watt": "14.530",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -89,7 +89,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.4104",
       "tokens_per_watt": "15.499",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -100,7 +100,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.4040",
       "tokens_per_watt": "11.780",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -111,7 +111,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.3731",
       "tokens_per_watt": "13.300",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -122,7 +122,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.3598",
       "tokens_per_watt": "12.639",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "ROCK 5B+",
@@ -144,7 +144,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.3390",
       "tokens_per_watt": "20.138",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -155,7 +155,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.3205",
       "tokens_per_watt": "16.190",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -166,7 +166,18 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.3068",
       "tokens_per_watt": "9.460",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
+    },
+    {
+      "platform": "RK3588",
+      "model": "MiniCPM4 0.5B",
+      "quant": "W8A8",
+      "tokens_per_sec": "45.13",
+      "power_w": "\u2014",
+      "usd_price": "$150",
+      "tokens_per_usd": "0.3009",
+      "tokens_per_watt": "\u2014",
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "RK3588",
@@ -177,7 +188,7 @@
       "usd_price": "$150",
       "tokens_per_usd": "0.2839",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -188,7 +199,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.2835",
       "tokens_per_watt": "14.711",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -199,7 +210,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.2807",
       "tokens_per_watt": "10.610",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -210,7 +221,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.2751",
       "tokens_per_watt": "13.140",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -221,7 +232,18 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.2590",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
+    },
+    {
+      "platform": "Jetson Orin Nano Super 8GB 8GB",
+      "model": "SmolLM2",
+      "quant": "INT4",
+      "tokens_per_sec": "64.50",
+      "power_w": "\u2014",
+      "usd_price": "$249",
+      "tokens_per_usd": "0.2590",
+      "tokens_per_watt": "\u2014",
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -232,7 +254,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.2458",
       "tokens_per_watt": "7.840",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -243,7 +265,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.2233",
       "tokens_per_watt": "8.950",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Raspberry Pi 5",
@@ -254,7 +276,7 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.2229",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -265,7 +287,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.2181",
       "tokens_per_watt": "6.680",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -276,7 +298,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.2173",
       "tokens_per_watt": "6.370",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -287,7 +309,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.2161",
       "tokens_per_watt": "26.994",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -298,7 +320,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.2117",
       "tokens_per_watt": "5.370",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -309,7 +331,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.2084",
       "tokens_per_watt": "4.890",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -320,7 +342,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.2060",
       "tokens_per_watt": "6.090",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -331,7 +353,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.2004",
       "tokens_per_watt": "4.730",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -342,7 +364,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1984",
       "tokens_per_watt": "7.260",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -353,7 +375,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1948",
       "tokens_per_watt": "10.410",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -364,7 +386,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1892",
       "tokens_per_watt": "5.480",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -375,7 +397,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1875",
       "tokens_per_watt": "6.990",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -386,7 +408,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1799",
       "tokens_per_watt": "5.380",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -397,7 +419,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1779",
       "tokens_per_watt": "5.190",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -408,7 +430,29 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1730",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
+    },
+    {
+      "platform": "Jetson Orin Nano Super 8GB 8GB",
+      "model": "Llama 3.2 3B",
+      "quant": "INT4",
+      "tokens_per_sec": "43.07",
+      "power_w": "\u2014",
+      "usd_price": "$249",
+      "tokens_per_usd": "0.1730",
+      "tokens_per_watt": "\u2014",
+      "source": "source \u2197 2027-01-01"
+    },
+    {
+      "platform": "Jetson Orin Nano Super 8GB 8GB",
+      "model": "Llama 3.2 3B",
+      "quant": "\u2014",
+      "tokens_per_sec": "43.00",
+      "power_w": "\u2014",
+      "usd_price": "$249",
+      "tokens_per_usd": "0.1727",
+      "tokens_per_watt": "\u2014",
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -419,7 +463,18 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1639",
       "tokens_per_watt": "6.020",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
+    },
+    {
+      "platform": "RK3588",
+      "model": "TinyLlama 1.1B",
+      "quant": "W8A8",
+      "tokens_per_sec": "24.49",
+      "power_w": "\u2014",
+      "usd_price": "$150",
+      "tokens_per_usd": "0.1633",
+      "tokens_per_watt": "\u2014",
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -430,7 +485,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1582",
       "tokens_per_watt": "8.699",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -441,7 +496,40 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1530",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
+    },
+    {
+      "platform": "Jetson Orin Nano Super 8GB 8GB",
+      "model": "Phi 3.5 3B",
+      "quant": "INT4",
+      "tokens_per_sec": "38.10",
+      "power_w": "\u2014",
+      "usd_price": "$249",
+      "tokens_per_usd": "0.1530",
+      "tokens_per_watt": "\u2014",
+      "source": "source \u2197 2027-01-01"
+    },
+    {
+      "platform": "Jetson Orin Nano Super 8GB 8GB",
+      "model": "Phi 3.5 3B + Whisper",
+      "quant": "\u2014",
+      "tokens_per_sec": "38.00",
+      "power_w": "\u2014",
+      "usd_price": "$249",
+      "tokens_per_usd": "0.1526",
+      "tokens_per_watt": "\u2014",
+      "source": "source \u2197 2027-01-01"
+    },
+    {
+      "platform": "Jetson Orin Nano Super 8GB 8GB",
+      "model": "Gemma 2B",
+      "quant": "\u2014",
+      "tokens_per_sec": "38.00",
+      "power_w": "25.0",
+      "usd_price": "$249",
+      "tokens_per_usd": "0.1526",
+      "tokens_per_watt": "1.520",
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -452,7 +540,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1482",
       "tokens_per_watt": "6.180",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -463,7 +551,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1462",
       "tokens_per_watt": "19.208",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -474,7 +562,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1438",
       "tokens_per_watt": "4.470",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -485,7 +573,18 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1404",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
+    },
+    {
+      "platform": "Jetson Orin Nano Super 8GB 8GB",
+      "model": "Gemma 2 2B",
+      "quant": "INT4",
+      "tokens_per_sec": "34.97",
+      "power_w": "\u2014",
+      "usd_price": "$249",
+      "tokens_per_usd": "0.1404",
+      "tokens_per_watt": "\u2014",
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -496,7 +595,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1402",
       "tokens_per_watt": "5.280",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -507,7 +606,29 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1402",
       "tokens_per_watt": "15.402",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
+    },
+    {
+      "platform": "Jetson Orin Nano Super 8GB 8GB",
+      "model": "Qwen2.5-Coder 1.5B",
+      "quant": "\u2014",
+      "tokens_per_sec": "34.00",
+      "power_w": "\u2014",
+      "usd_price": "$249",
+      "tokens_per_usd": "0.1366",
+      "tokens_per_watt": "\u2014",
+      "source": "source \u2197 2027-01-01"
+    },
+    {
+      "platform": "Jetson Orin Nano Super 8GB 8GB",
+      "model": "Qwen2.5-Coder 1.5B",
+      "quant": "\u2014",
+      "tokens_per_sec": "34.00",
+      "power_w": "25.0",
+      "usd_price": "$249",
+      "tokens_per_usd": "0.1366",
+      "tokens_per_watt": "1.360",
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -518,7 +639,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1361",
       "tokens_per_watt": "6.831",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Raspberry Pi 5",
@@ -529,7 +650,7 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.1314",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -540,7 +661,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1305",
       "tokens_per_watt": "6.779",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -551,7 +672,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1297",
       "tokens_per_watt": "5.340",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -562,7 +683,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1269",
       "tokens_per_watt": "14.998",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -573,7 +694,18 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1253",
       "tokens_per_watt": "5.380",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
+    },
+    {
+      "platform": "Jetson Orin Nano Super 8GB 8GB",
+      "model": "Llama 3.2 3B",
+      "quant": "\u2014",
+      "tokens_per_sec": "30.00",
+      "power_w": "25.0",
+      "usd_price": "$249",
+      "tokens_per_usd": "0.1205",
+      "tokens_per_watt": "1.200",
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -584,7 +716,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1197",
       "tokens_per_watt": "5.490",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -595,7 +727,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1129",
       "tokens_per_watt": "5.660",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -606,7 +738,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1104",
       "tokens_per_watt": "6.389",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -617,7 +749,18 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.1104",
       "tokens_per_watt": "12.399",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
+    },
+    {
+      "platform": "RK3588",
+      "model": "InternLM2 1.8B",
+      "quant": "W8A8",
+      "tokens_per_sec": "15.58",
+      "power_w": "\u2014",
+      "usd_price": "$150",
+      "tokens_per_usd": "0.1039",
+      "tokens_per_watt": "\u2014",
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -628,7 +771,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.0976",
       "tokens_per_watt": "5.100",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Raspberry Pi 5",
@@ -650,7 +793,7 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.0971",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -661,7 +804,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.0956",
       "tokens_per_watt": "6.641",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -672,7 +815,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.0924",
       "tokens_per_watt": "3.430",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Radxa ROCK 5B+ 24GB",
@@ -683,7 +826,18 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.0891",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
+    },
+    {
+      "platform": "Jetson Orin Nano Super 8GB 8GB",
+      "model": "Qwen2.5 7B",
+      "quant": "\u2014",
+      "tokens_per_sec": "22.00",
+      "power_w": "\u2014",
+      "usd_price": "$249",
+      "tokens_per_usd": "0.0883",
+      "tokens_per_watt": "\u2014",
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -694,7 +848,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.0876",
       "tokens_per_watt": "3.940",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -705,7 +859,29 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.0873",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
+    },
+    {
+      "platform": "Jetson Orin Nano Super 8GB 8GB",
+      "model": "Qwen2.5 7B",
+      "quant": "INT4",
+      "tokens_per_sec": "21.75",
+      "power_w": "\u2014",
+      "usd_price": "$249",
+      "tokens_per_usd": "0.0873",
+      "tokens_per_watt": "\u2014",
+      "source": "source \u2197 2027-01-01"
+    },
+    {
+      "platform": "Jetson Orin Nano Super 8GB 8GB",
+      "model": "PaliGemma2 3B",
+      "quant": "INT4",
+      "tokens_per_sec": "21.60",
+      "power_w": "\u2014",
+      "usd_price": "$249",
+      "tokens_per_usd": "0.0867",
+      "tokens_per_watt": "\u2014",
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -716,7 +892,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.0843",
       "tokens_per_watt": "10.010",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "x86 PC + NVIDIA GeForce RTX 4090 24GB 24GB",
@@ -727,7 +903,7 @@
       "usd_price": "$1599",
       "tokens_per_usd": "0.0799",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -738,7 +914,18 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.0769",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
+    },
+    {
+      "platform": "Jetson Orin Nano Super 8GB 8GB",
+      "model": "Llama 3.1 8B",
+      "quant": "INT4",
+      "tokens_per_sec": "19.14",
+      "power_w": "\u2014",
+      "usd_price": "$249",
+      "tokens_per_usd": "0.0769",
+      "tokens_per_watt": "\u2014",
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -749,7 +936,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.0767",
       "tokens_per_watt": "4.100",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Raspberry Pi 5",
@@ -771,7 +958,7 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.0703",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -782,7 +969,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.0663",
       "tokens_per_watt": "7.801",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -793,7 +980,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.0622",
       "tokens_per_watt": "9.022",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -804,7 +991,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.0570",
       "tokens_per_watt": "7.201",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -815,7 +1002,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.0562",
       "tokens_per_watt": "4.100",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -826,7 +1013,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.0550",
       "tokens_per_watt": "5.900",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Radxa ROCK 5B+ 24GB",
@@ -837,7 +1024,18 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.0549",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
+    },
+    {
+      "platform": "Jetson Orin Nano Super 8GB 8GB",
+      "model": "SmolVLM 2B",
+      "quant": "INT4",
+      "tokens_per_sec": "12.90",
+      "power_w": "\u2014",
+      "usd_price": "$249",
+      "tokens_per_usd": "0.0518",
+      "tokens_per_watt": "\u2014",
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Raspberry Pi 5",
@@ -848,7 +1046,7 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.0514",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Raspberry Pi 5 8GB",
@@ -859,7 +1057,7 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.0514",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -870,7 +1068,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.0486",
       "tokens_per_watt": "5.399",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -881,7 +1079,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.0474",
       "tokens_per_watt": "5.060",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Radxa ROCK 5B+ 24GB",
@@ -892,7 +1090,7 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.0457",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Raspberry Pi 5",
@@ -914,7 +1112,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.0450",
       "tokens_per_watt": "5.700",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Raspberry Pi 5",
@@ -936,7 +1134,7 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.0417",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Raspberry Pi 5 8GB",
@@ -947,7 +1145,7 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.0400",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -958,7 +1156,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.0394",
       "tokens_per_watt": "4.080",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -969,7 +1167,7 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.0394",
       "tokens_per_watt": "4.769",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Radxa ROCK 5B+ 24GB",
@@ -980,7 +1178,7 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.0377",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Jetson Orin Nano Super 8GB 8GB",
@@ -991,7 +1189,18 @@
       "usd_price": "$249",
       "tokens_per_usd": "0.0370",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
+    },
+    {
+      "platform": "Jetson Orin Nano Super 8GB 8GB",
+      "model": "Gemma 2 9B",
+      "quant": "INT4",
+      "tokens_per_sec": "9.21",
+      "power_w": "\u2014",
+      "usd_price": "$249",
+      "tokens_per_usd": "0.0370",
+      "tokens_per_watt": "\u2014",
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Apple Mac mini M6 32GB 32GB",
@@ -1035,7 +1244,7 @@
       "usd_price": "$1599",
       "tokens_per_usd": "0.0340",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Apple Mac mini M6 16GB 16GB",
@@ -1057,7 +1266,7 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.0331",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Apple Mac mini M6 32GB 32GB",
@@ -1079,7 +1288,7 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.0326",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Apple Mac mini M6 32GB 32GB",
@@ -1123,7 +1332,7 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.0269",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Apple Mac mini M6 32GB 32GB",
@@ -1167,7 +1376,7 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.0234",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "GMKtec EVO-X2 64GB",
@@ -1179,6 +1388,17 @@
       "tokens_per_usd": "0.0227",
       "tokens_per_watt": "0.769",
       "source": "source \u2197 2026-12-01 ROI vs cloud \u2192 $0.04/1M cloud"
+    },
+    {
+      "platform": "Jetson Orin Nano Super 8GB 8GB",
+      "model": "InternVL2.5 4B",
+      "quant": "INT4",
+      "tokens_per_sec": "5.10",
+      "power_w": "\u2014",
+      "usd_price": "$249",
+      "tokens_per_usd": "0.0205",
+      "tokens_per_watt": "\u2014",
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Beelink GTR9 Pro 128GB 128GB",
@@ -1222,7 +1442,7 @@
       "usd_price": "$3800",
       "tokens_per_usd": "0.0178",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01 ROI vs cloud \u2192 $0.11/1M cloud"
+      "source": "source \u2197 2027-01-01 ROI vs cloud \u2192 $0.11/1M cloud"
     },
     {
       "platform": "Apple Mac Studio M5 Ultra 256GB 256GB",
@@ -1277,7 +1497,7 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.0154",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Apple Mac Studio M5 Ultra 256GB 256GB",
@@ -1321,7 +1541,7 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.0126",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Radxa ROCK 5B+ 24GB",
@@ -1332,7 +1552,7 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.0114",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Beelink GTR9 Pro 128GB 128GB",
@@ -1387,7 +1607,7 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.0091",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Radxa ROCK 5B+ (RK3588, 24 GB RAM) 24GB",
@@ -1409,7 +1629,7 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.0086",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-11-11"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Apple Mac Studio M5 Ultra 256GB 256GB",
@@ -1530,7 +1750,7 @@
       "usd_price": "$175",
       "tokens_per_usd": "0.0057",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01"
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Apple Mac mini M6 32GB 32GB",
@@ -1563,7 +1783,7 @@
       "usd_price": "$9499",
       "tokens_per_usd": "0.0050",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01 ROI vs cloud \u2192 $1.88/1M cloud"
+      "source": "source \u2197 2027-01-01 ROI vs cloud \u2192 $1.88/1M cloud"
     },
     {
       "platform": "Apple Mac Studio M5 Ultra 256GB 256GB",
@@ -1610,6 +1830,17 @@
       "source": "source \u2197 2026-11-17 ROI vs cloud \u2192 $1.20/1M cloud"
     },
     {
+      "platform": "Jetson Orin Nano Super 8GB 8GB",
+      "model": "VILA 1.5 3B",
+      "quant": "INT4",
+      "tokens_per_sec": "1.06",
+      "power_w": "\u2014",
+      "usd_price": "$249",
+      "tokens_per_usd": "0.0043",
+      "tokens_per_watt": "\u2014",
+      "source": "source \u2197 2027-01-01"
+    },
+    {
       "platform": "Apple Mac Studio M5 Ultra 256GB 256GB",
       "model": "MiniMax M3.1 Flash",
       "quant": "oQ3e",
@@ -1619,6 +1850,17 @@
       "tokens_per_usd": "0.0039",
       "tokens_per_watt": "\u2014",
       "source": "source \u2197 2026-11-17 ROI vs cloud \u2192 $0.60/1M cloud"
+    },
+    {
+      "platform": "Jetson Orin Nano Super 8GB 8GB",
+      "model": "VILA 1.5 8B",
+      "quant": "INT4",
+      "tokens_per_sec": "0.83",
+      "power_w": "\u2014",
+      "usd_price": "$249",
+      "tokens_per_usd": "0.0033",
+      "tokens_per_watt": "\u2014",
+      "source": "source \u2197 2027-01-01"
     },
     {
       "platform": "Apple Mac Studio M5 Ultra 256GB 256GB",
@@ -1684,7 +1926,7 @@
       "usd_price": "$3800",
       "tokens_per_usd": "0.0014",
       "tokens_per_watt": "\u2014",
-      "source": "source \u2197 2026-12-01 ROI vs cloud \u2192 $0.72/1M cloud"
+      "source": "source \u2197 2027-01-01 ROI vs cloud \u2192 $0.72/1M cloud"
     }
   ]
 }
